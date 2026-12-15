@@ -1,0 +1,18 @@
+[project]
+name = "neetcode-submissions"
+version = "1.0.0"
+description = "NeetCode solutions with an automated test harness"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+# Submissions are an archive of what was submitted on NeetCode: lint only the tooling.
+include = ["tests/**/*.py", "scripts/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
